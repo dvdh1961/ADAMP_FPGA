@@ -4,6 +4,8 @@ ADAM+ FPGA is a Adam-compatible FPGA core bare-metal build on the **XILINX PYNQ-
 
 Developed by **DannyVdH**, the creator of ADAM+.
 
+![ADAMP_FPGA_board](bitmaps/DFR0600.png)
+
 ---
 
 ## 💾 Downloads
