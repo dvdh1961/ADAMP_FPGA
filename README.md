@@ -7,8 +7,11 @@ Developed by **DannyVdH**, the creator of ADAM+.
 ![ADAMP_FPGA_board](bitmaps/DFR0600.png)
 
 ---
+## FLOW DIAGRAM
+![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram.png)
 
-![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram1.png)
+## MAIN SCREEN
+![ADAMP_FPGA_mainscreen](bitmaps/ADAMP_MAIN.png)
 
 ---
 
