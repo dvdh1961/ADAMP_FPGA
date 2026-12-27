@@ -1,5 +1,3 @@
----
-
 ![ADAMP_FPGA_logo](bitmaps/adamlogo.png)
 
 ADAM+ FPGA is a Adam-compatible FPGA core for the **XILINXk**. 
