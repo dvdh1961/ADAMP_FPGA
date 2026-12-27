@@ -8,6 +8,10 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 ---
 
+![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram-hdmi.png)
+
+---
+
 ## 💾 Downloads
 
 [![Support me on Patreon](https://img.shields.io/badge/Support%20me%20on-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/DannyVdH)
