@@ -8,7 +8,7 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 ---
 
-![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram-hdmi.png)
+![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram-adamnet.png)
 
 ---
 
