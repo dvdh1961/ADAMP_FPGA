@@ -11,7 +11,7 @@ Developed by **DannyVdH**, the creator of ADAM+.
 ![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram.png)
 
 ## MAIN SCREEN
-![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN.mp4)
+![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN.gif)
 
 ---
 
