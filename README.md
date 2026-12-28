@@ -6,7 +6,7 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 [![ADAM+ FPGA interest votes](https://adam-plus-fpga-interest.dannyvdh.chatgpt.site/votes.svg)](https://adam-plus-fpga-interest.dannyvdh.chatgpt.site/)
 
-![ADAMP_FPGA_board](bitmaps/DFR0600.png)
+[![ADAMP_FPGA_board](bitmaps/DFR0600.png)](https://www.amd.com/en/corporate/university-program/aup-boards/pynq-z2.html)
 
 ---
 ## FLOW DIAGRAM
