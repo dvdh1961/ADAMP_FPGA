@@ -4,6 +4,16 @@ ADAM+ FPGA is a Adam-compatible FPGA core bare-metal build on the **XILINX PYNQ-
 
 Developed by **DannyVdH**, the creator of ADAM+.
 
+Dear retro computing fans,
+
+You can help shape the future of ADAM+ FPGA by sharing your ideas, suggestions, and wish lists. If you’d like to support the project financially, even a small donation is welcome and helps cover the cost of the hardware and materials I need for development.
+
+My goal is to breathe new life into the Coleco ADAM and ColecoVision with FPGA technology. If you still have original hardware, you’ll be able to use it with the project, including disk drives, cartridges, printers, keyboards, and joysticks. And if you don’t own any of the original gear, you’ll still be able to enjoy the experience.
+
+I hope you have as much fun using it as I’ve had developing it. Everything you need to build your own will be available here soon, and a custom case will follow.
+
+Like the project? Give the button a click to show your support!
+
 [![ADAM+ FPGA interest votes](https://adam-plus-fpga-interest.dannyvdh.chatgpt.site/votes.svg)](https://adam-plus-fpga-interest.dannyvdh.chatgpt.site/)
 [![Donate via PayPal](https://img.shields.io/badge/Donate%20via-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/DannyVdHeuvel)
 
