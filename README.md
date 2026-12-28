@@ -12,6 +12,12 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 ## MAIN SCREEN
 ![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN.gif)
+![ADAMP_FPGA_ADAMP_0001](bitmaps/ADAMP_0001.bmp)
+![ADAMP_FPGA_ADAMP_0002](bitmaps/ADAMP_0002.bmp)
+![ADAMP_FPGA_ADAMP_0003](bitmaps/ADAMP_0003.bmp)
+![ADAMP_FPGA_ADAMP_0004](bitmaps/ADAMP_0004.bmp)
+![ADAMP_FPGA_ADAMP_0005](bitmaps/ADAMP_0005.bmp)
+![ADAMP_FPGA_ADAMP_0006](bitmaps/ADAMP_0006.bmp)
 
 ---
 
