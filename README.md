@@ -18,6 +18,7 @@ Developed by **DannyVdH**, the creator of ADAM+.
 ![ADAMP_FPGA_ADAMP_0004](bitmaps/ADAMP_0004.BMP)
 ![ADAMP_FPGA_ADAMP_0005](bitmaps/ADAMP_0005.BMP)
 ![ADAMP_FPGA_ADAMP_0006](bitmaps/ADAMP_0006.BMP)
+![ADAMP_FPGA_ADAMP_0006](bitmaps/ADAMP_0007.BMP)
 
 ---
 
