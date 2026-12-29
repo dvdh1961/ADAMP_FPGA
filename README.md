@@ -26,6 +26,8 @@ Thanks, DannyVdH
 ![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram.png)
 
 ## MAIN SCREEN
+![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN.gif)
+
 ![ADAMP_FPGA_ADAMP_0001](bitmaps/ADAMP_0001.BMP)
 ![ADAMP_FPGA_ADAMP_0002](bitmaps/ADAMP_0002.BMP)
 ![ADAMP_FPGA_ADAMP_0003](bitmaps/ADAMP_0003.BMP)
