@@ -1,4 +1,4 @@
-![ADAMP_FPGA_logo](bitmaps/adamlogo.png)
+![ADAMP_FPGA_logo](bitmaps/ADAM+ FPGA-chip.png)
 
 ADAM+ FPGA is a Adam-compatible FPGA core bare-metal build on the **XILINX PYNQ-Z2 board**.
 
