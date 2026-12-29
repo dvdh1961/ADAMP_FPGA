@@ -38,7 +38,7 @@ Will be soon
 
 ## 🚀 Versions
 
-Version 0.1.12.26.ADAMP_FPGA
+Version 0.1.12.26.FPGA
 
 In development
 
