@@ -23,7 +23,7 @@ Thanks, DannyVdH
 [![ADAMP_FPGA_board](bitmaps/DFR0600.png)](https://www.amd.com/en/corporate/university-program/aup-boards/pynq-z2.html)
 
 ---
-## FLOW DIAGRAM
+## INTERNAL STRUCTURE
 ![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram.png)
 
 ## PREVIEW
