@@ -23,7 +23,6 @@ Thanks, DannyVdH
 
 ---
 ## FLOW DIAGRAM
-![ADAMP_FPGA_diagram](bitmaps/adamp-fpga-board-diagram.png)
 
 ## MAIN SCREEN
 ![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN.gif)
