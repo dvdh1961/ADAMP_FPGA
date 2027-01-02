@@ -32,6 +32,9 @@ Thanks, DannyVdH
 ## PROTOTYPE COMPUTER CASE
 ![ADAMP_FPGA_case](bitmaps/ADAM+FPGA.png)
 
+## MECHANICAL KEYBOARD
+![ADAMP_FPGA_case](bitmaps/ADAM+KEYBOARD.png)
+
 ---
 
 ## 💾 Downloads
