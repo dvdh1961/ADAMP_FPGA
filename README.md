@@ -29,6 +29,9 @@ Thanks, DannyVdH
 ## PREVIEW
 ![ADAMP_FPGA_mainscreen](bitmaps/MAINSCREEN1.gif)
 
+## PROTOTYPE COMPUTER CASE
+![ADAMP_FPGA_case](bitmaps/ADAM+FPGA.png)
+
 ---
 
 ## 💾 Downloads
